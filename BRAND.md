@@ -48,6 +48,7 @@ exported from that master.
 | ----------------------- | --------- | --------- | ------------------------------ |
 | `background`            | `#f9f9f7` | `#0d0d0d` | Page                           |
 | `surface`               | `#fcfcfb` | `#1a1a19` | Cards, sheets                  |
+| `surface-alt`           | `#f2f1ec` | `#242422` | Inset rows, chips, pressed states |
 | `foreground`            | `#0b0b0b` | `#ffffff` | Primary text                   |
 | `foreground-secondary`  | `#52514e` | `#c3c2b7` | Secondary text                 |
 | `foreground-muted`      | `#898781` | `#898781` | Axis labels, hints             |
@@ -55,7 +56,8 @@ exported from that master.
 | `axis`                  | `#c3c2b7` | `#383835` | Chart baselines                |
 | `brand`                 | `#137c56` | `#199e70` | Green text, icons, focus rings (≥ 4.5:1) |
 | `brand-fill`            | `#137c56` | `#137c56` | Solid fills under white text (5.2:1) |
-| `on-brand`              | `#ffffff` | `#ffffff` | Text on `brand-fill`           |
+| `on-brand`              | `#ffffff` | `#0d0d0d` | Text on a `brand` fill (dark `brand` is too light for white text) |
+| `on-brand-fill`         | `#ffffff` | `#ffffff` | Text on `brand-fill`           |
 
 ### Status (fixed, never reused as a series colour)
 
@@ -68,6 +70,21 @@ exported from that master.
 
 Always pair status colour with an icon and a label, never colour alone.
 Warning and serious sit below 3:1 on light backgrounds by design.
+
+### Text-safe status (numbers and words)
+
+The status fills above are for dots, bars and badges. When the colour *is* the
+text (a gain, a loss, an overdue amount), use these. They reach 4.5:1 on
+`background`, `surface` and `surface-alt` in their mode.
+
+| Token      | Light     | Dark      | Used for                    |
+| ---------- | --------- | --------- | --------------------------- |
+| `positive` | `#0a7d0a` | `#0ca30c` | Gains, money in, on track   |
+| `negative` | `#b8312f` | `#ff8a7e` | Losses, money out, overdue  |
+| `caution`  | `#94600a` | `#fab219` | Warnings worth a look       |
+
+Muted text that people must read uses `foreground-secondary`.
+`foreground-muted` (3.4:1 on light) is for axis labels and decoration only.
 
 ### Chart series (fixed order, never cycled or reshuffled per chart)
 

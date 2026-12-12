@@ -1,6 +1,6 @@
 {
   "name": "@moneyfestum/brand",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Moneyfestum logos, colours and design tokens, shared by the platform and the mobile app.",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
