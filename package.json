@@ -1,0 +1,33 @@
+{
+  "name": "@moneyfestum/brand",
+  "version": "0.1.0",
+  "description": "Moneyfestum logos, colours and design tokens, shared by the platform and the mobile app.",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "repository": "github:moneyfestum/brand",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./tokens.css": "./dist/tokens.css",
+    "./tokens.json": "./tokens/tokens.json",
+    "./logos/*": "./logos/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "tokens",
+    "logos/symbol",
+    "logos/wordmark"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs && git diff --exit-code -- dist"
+  }
+}

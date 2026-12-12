@@ -1,0 +1,74 @@
+/* Generated from tokens/tokens.json by scripts/build.mjs. Do not edit. */
+
+:root {
+  color-scheme: light;
+  --background: #f9f9f7;
+  --surface: #fcfcfb;
+  --foreground: #0b0b0b;
+  --foreground-secondary: #52514e;
+  --foreground-muted: #898781;
+  --border: #e1e0d9;
+  --axis: #c3c2b7;
+  --brand: #137c56;
+  --brand-fill: #137c56;
+  --on-brand: #ffffff;
+  --status-good: #0ca30c;
+  --status-warning: #fab219;
+  --status-serious: #ec835a;
+  --status-critical: #d03b3b;
+  --series-1: #2a78d6;
+  --series-2: #eb6834;
+  --series-3: #1baf7a;
+  --series-4: #eda100;
+  --logo-green: #1baf7a;
+  --logo-ink: #0b0b0b;
+  --logo-paper: #ffffff;
+  --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --background: #0d0d0d;
+    --surface: #1a1a19;
+    --foreground: #ffffff;
+    --foreground-secondary: #c3c2b7;
+    --foreground-muted: #898781;
+    --border: #2c2c2a;
+    --axis: #383835;
+    --brand: #199e70;
+    --brand-fill: #137c56;
+    --on-brand: #ffffff;
+    --status-good: #0ca30c;
+    --status-warning: #fab219;
+    --status-serious: #ec835a;
+    --status-critical: #d03b3b;
+    --series-1: #3987e5;
+    --series-2: #d95926;
+    --series-3: #199e70;
+    --series-4: #c98500;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #0d0d0d;
+  --surface: #1a1a19;
+  --foreground: #ffffff;
+  --foreground-secondary: #c3c2b7;
+  --foreground-muted: #898781;
+  --border: #2c2c2a;
+  --axis: #383835;
+  --brand: #199e70;
+  --brand-fill: #137c56;
+  --on-brand: #ffffff;
+  --status-good: #0ca30c;
+  --status-warning: #fab219;
+  --status-serious: #ec835a;
+  --status-critical: #d03b3b;
+  --series-1: #3987e5;
+  --series-2: #d95926;
+  --series-3: #199e70;
+  --series-4: #c98500;
+}
